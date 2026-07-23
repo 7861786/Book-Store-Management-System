@@ -19,7 +19,7 @@ const orderSchema = new mongoose.Schema({
         zipcode: String,
     },
     phone: {
-        type: Number,
+        type: String,
         required: true,
     },
     productIds:[
