@@ -9,9 +9,11 @@ require('dotenv').config()
 // middleware
 app.use(express.json());
 app.use(cors({
-    origin: ['http://localhost:5173', 'https://book-app-frontend-tau.vercel.app'],
+    origin: ["http://localhost:5173",
+    "https://book-app-frontend-tau.vercel.app",
+    "https://book-store-management-system-delta.vercel.app"],
     credentials: true
-}))
+}));
 
 // routes
 const bookRoutes = require('./src/books/book.route');
